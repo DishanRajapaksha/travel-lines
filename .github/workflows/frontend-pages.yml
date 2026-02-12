@@ -2,11 +2,8 @@ name: Frontend Pages Deploy
 
 on:
   push:
-    branches: [main]
-    paths:
-      - 'frontend/**'
-      - '.github/workflows/frontend-pages.yml'
-  workflow_dispatch:
+    tags:
+      - '*'
 
 permissions:
   contents: read
@@ -37,11 +34,33 @@ jobs:
 
       - run: npm ci
 
+      - name: Resolve base path
+        run: |
+          BASE_PATH="${PAGES_BASE_PATH}"
+          if [ -z "${BASE_PATH}" ]; then
+            REPO_NAME="${GITHUB_REPOSITORY#*/}"
+            BASE_PATH="/${REPO_NAME}/"
+          fi
+
+          if [[ "${BASE_PATH}" != /* ]]; then
+            BASE_PATH="/${BASE_PATH}"
+          fi
+          if [[ "${BASE_PATH}" != */ ]]; then
+            BASE_PATH="${BASE_PATH}/"
+          fi
+
+          echo "VITE_BASE_PATH=${BASE_PATH}" >> "${GITHUB_ENV}"
+          echo "Using VITE_BASE_PATH=${BASE_PATH}"
+        env:
+          PAGES_BASE_PATH: ${{ vars.VITE_BASE_PATH }}
+
       - name: Build
         run: npm run build
         env:
-          VITE_BASE_PATH: /
           VITE_GEOCODE_API_URL: ${{ vars.VITE_GEOCODE_API_URL }}
+
+      - name: Add SPA fallback
+        run: cp dist/index.html dist/404.html
 
       - uses: actions/configure-pages@v5
 

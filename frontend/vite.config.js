@@ -3,9 +3,10 @@ import react from '@vitejs/plugin-react';
 
 export default defineConfig(({ mode }) => {
   const env = loadEnv(mode, process.cwd(), '');
+  const basePath = process.env.VITE_BASE_PATH || env.VITE_BASE_PATH || '/';
 
   return {
-    base: env.VITE_BASE_PATH || '/',
+    base: basePath,
     publicDir: false,
     plugins: [react()],
     server: {

@@ -8,7 +8,9 @@
 ## 2. Environment
 
 - Optional: `VITE_GEOCODE_API_URL` repository variable for build-time backend URL.
-- Optional: `VITE_BASE_PATH` (defaults to `/`).
+- Optional: `VITE_BASE_PATH` repository variable.
+  - For project pages (for example `https://<user>.github.io/travel-lines/`), leave it unset and the workflow auto-uses `/<repo>/`.
+  - For custom domain root (for example `https://example.com/`), set `VITE_BASE_PATH=/`.
 
 ## 3. Deploy
 
@@ -20,3 +22,4 @@
 - Open your domain root.
 - Upload CSV and confirm map renders.
 - Confirm auto-resolve button appears only when `VITE_GEOCODE_API_URL` is configured.
+- If you still see 404 asset errors, confirm the Pages `VITE_BASE_PATH` variable matches your URL path.
