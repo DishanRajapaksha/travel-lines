@@ -1,0 +1,818 @@
+{
+  "1e C. Huygensstraat": {
+    "lat": 52.3630125,
+    "lng": 4.8750893,
+    "label": "Overtoom/ 1e C. Huygensstraat, Eerste Constantijn Huygensstraat, Helmersbuurt, Oud-West, West, Amsterdam, Noord-Holland, Nederland, 1054 BW, Nederland",
+    "query": "1e Constantijn Huygensstraat, Amsterdam, Netherlands"
+  },
+  "1e Con. Huygensstraat": {
+    "lat": 52.3630125,
+    "lng": 4.8750893,
+    "label": "Overtoom/ 1e C. Huygensstraat, Eerste Constantijn Huygensstraat, Helmersbuurt, Oud-West, West, Amsterdam, Noord-Holland, Nederland, 1054 BW, Nederland",
+    "query": "1e Constantijn Huygensstraat, Amsterdam, Netherlands"
+  },
+  "2e Van der Helststraat": {
+    "lat": 52.3525918,
+    "lng": 4.8948209,
+    "label": "Tweede Van der Helststraat, Nieuwe Pijp, De Pijp, Zuid, Amsterdam, Noord-Holland, Nederland, 1072 PC, Nederland",
+    "query": "2e Van der Helststraat, Amsterdam, Netherlands"
+  },
+  "Alexanderplein": {
+    "lat": 52.3632601,
+    "lng": 4.9200072,
+    "label": "Alexanderplein, Oost, Amsterdam, Noord-Holland, Nederland, 1018 CG, Nederland",
+    "query": "Alexanderplein, Amsterdam, Netherlands"
+  },
+  "Alkmaar": {
+    "lat": 52.6008538,
+    "lng": 4.8170994,
+    "label": "Alkmaar, Noord-Holland, Nederland",
+    "query": "Alkmaar, Netherlands"
+  },
+  "Amsterdam Bijlmer ArenA": {
+    "lat": 52.3122449,
+    "lng": 4.9470883,
+    "label": "Amsterdam Bijlmer ArenA, Hoekenrode, H-Buurt, Zuidoost, Amsterdam, Noord-Holland, Nederland, 1102 BR, Nederland",
+    "query": "Amsterdam Bijlmer ArenA, Netherlands"
+  },
+  "Amsterdam Centraal": {
+    "lat": 52.378901,
+    "lng": 4.9005805,
+    "label": "Amsterdam Centraal, Middentunnel, Centrum, Amsterdam, Noord-Holland, Nederland, 1012 AB, Nederland",
+    "query": "Amsterdam Centraal, Netherlands"
+  },
+  "Amsterdam Lelylaan": {
+    "lat": 52.3578341,
+    "lng": 4.8339197,
+    "label": "Amsterdam Lelylaan, Cornelis Lelylaan, Overtoomse Veld, Nieuw-West, Amsterdam, Noord-Holland, Nederland, 1062 HX, Nederland",
+    "query": "Amsterdam Lelylaan, Netherlands"
+  },
+  "Amsterdam Muiderpoort": {
+    "lat": 52.3608208,
+    "lng": 4.9312094,
+    "label": "Amsterdam Muiderpoort, Oosterspoorplein, Dapperbuurt, Oost, Amsterdam, Noord-Holland, Nederland, 1093 JW, Nederland",
+    "query": "Amsterdam Muiderpoort, Netherlands"
+  },
+  "Amsterdam Sloterdijk": {
+    "lat": 52.3890317,
+    "lng": 4.8381062,
+    "label": "Amsterdam Sloterdijk, A, Teleport, Nieuw-West, Amsterdam, Noord-Holland, Nederland, 1043 GV, Nederland",
+    "query": "Amsterdam Sloterdijk, Netherlands"
+  },
+  "Amsterdam Zuid": {
+    "lat": 52.3388074,
+    "lng": 4.873191,
+    "label": "Amsterdam Zuid, 10, Zuidplein, Strawinsky, Zuidas, Zuid, Amsterdam, Noord-Holland, Nederland, 1077 XV, Nederland",
+    "query": "Amsterdam Zuid, Netherlands"
+  },
+  "Amsterdam, Prins Hendrikkade": {
+    "lat": 52.372334,
+    "lng": 4.9142317,
+    "label": "Amsterdam, Prins Hendrikkade, Marineterrein, Oostelijke Eilanden, Centrum, Amsterdam, Noord-Holland, Nederland, 1018 AA, Nederland",
+    "query": "Amsterdam, Prins Hendrikkade, Netherlands"
+  },
+  "Apeldoorn": {
+    "lat": 52.1795738,
+    "lng": 5.9300775,
+    "label": "Apeldoorn, Gelderland, Nederland",
+    "query": "Apeldoorn, Netherlands"
+  },
+  "Arnhem Centraal": {
+    "lat": 51.985052,
+    "lng": 5.9001826,
+    "label": "Arnhem Centraal, Renssenstraat, Utrechtsestraat, Heijenoord/Lombok, Arnhem, Gelderland, Nederland, 6811 MB, Nederland",
+    "query": "Arnhem Centraal, Netherlands"
+  },
+  "Azartplein": {
+    "lat": 52.3774647,
+    "lng": 4.9368001,
+    "label": "Azartplein, Java-eiland, Oostelijk Havengebied, Oost, Amsterdam, Noord-Holland, Nederland, 1019 PC, Nederland",
+    "query": "Azartplein, Amsterdam, Netherlands"
+  },
+  "Bierkade": {
+    "lat": 52.074518,
+    "lng": 4.3181964,
+    "label": "Bierkade, Stationsbuurt, Centrum, Den Haag, Zuid-Holland, Nederland, 2515 NC, Nederland",
+    "query": "Bierkade, Den Haag, Netherlands"
+  },
+  "Bilderdijkstraat": {
+    "lat": 52.3725899,
+    "lng": 4.8714801,
+    "label": "Bilderdijkstraat, Da Costabuurt, West, Amsterdam, Noord-Holland, Nederland, 1052 JJ, Nederland",
+    "query": "Bilderdijkstraat, Amsterdam, Netherlands"
+  },
+  "Bos en Lommerplein": {
+    "lat": 52.3781619,
+    "lng": 4.8466725,
+    "label": "Bos en Lommerplein, Bosleeuw, Bos en Lommer, West, Amsterdam, Noord-Holland, Nederland, 1055 EK, Nederland",
+    "query": "Bos en Lommerplein, Amsterdam, Netherlands"
+  },
+  "Breda": {
+    "lat": 51.5887845,
+    "lng": 4.7760237,
+    "label": "Breda, Noord-Brabant, Nederland",
+    "query": "Breda, Netherlands"
+  },
+  "Breitnerstraat": {
+    "lat": 52.3513682,
+    "lng": 4.8733962,
+    "label": "Breitnerstraat, Apollobuurt, Oud-Zuid, Zuid, Amsterdam, Noord-Holland, Nederland, 1077 BL, Nederland",
+    "query": "Breitnerstraat, Amsterdam, Netherlands"
+  },
+  "Bullewijk": {
+    "lat": 52.3066107,
+    "lng": 4.9522364,
+    "label": "Bullewijk, Karspeldreef, H-Buurt, Zuidoost, Amsterdam, Noord-Holland, Nederland, 1102 CS, Nederland",
+    "query": "Bullewijk, Amsterdam, Netherlands"
+  },
+  "Burg. Eliasstraat": {
+    "lat": 52.381796,
+    "lng": 4.8272982,
+    "label": "Burgemeester Eliasstraat, Slotermeer, Nieuw-West, Amsterdam, Noord-Holland, Nederland, 1063 EW, Nederland",
+    "query": "Burgemeester Eliasstraat, Amsterdam, Netherlands"
+  },
+  "Burgemeester Eliasstraat": {
+    "lat": 52.381796,
+    "lng": 4.8272982,
+    "label": "Burgemeester Eliasstraat, Slotermeer, Nieuw-West, Amsterdam, Noord-Holland, Nederland, 1063 EW, Nederland",
+    "query": "Burgemeester Eliasstraat, Amsterdam, Netherlands"
+  },
+  "Burgemeester Fockstraat": {
+    "lat": 52.3806165,
+    "lng": 4.8324315,
+    "label": "Burgemeester Fockstraat, Slotermeer, Nieuw-West, Amsterdam, Noord-Holland, Nederland, 1063 VZ, Nederland",
+    "query": "Burgemeester Fockstraat, Amsterdam, Netherlands"
+  },
+  "Centraal Station": {
+    "lat": 52.378901,
+    "lng": 4.9005805,
+    "label": "Amsterdam Centraal, Middentunnel, Centrum, Amsterdam, Noord-Holland, Nederland, 1012 AB, Nederland",
+    "query": "Amsterdam Centraal Station, Amsterdam, Netherlands"
+  },
+  "Centrum": {
+    "lat": 52.0775985,
+    "lng": 4.3151231,
+    "label": "Centrum, Den Haag, Zuid-Holland, Nederland",
+    "query": "Centrum, Den Haag, Netherlands"
+  },
+  "Concertgebouw": {
+    "lat": 52.3561982,
+    "lng": 4.8790448,
+    "label": "Concertgebouw, 2, Concertgebouwplein, Museumkwartier, Oud-Zuid, Zuid, Amsterdam, Noord-Holland, Nederland, 1071 LN, Nederland",
+    "query": "Concertgebouw, Amsterdam, Netherlands"
+  },
+  "De Pijp": {
+    "lat": 52.3533455,
+    "lng": 4.8969623,
+    "label": "De Pijp, Zuid, Amsterdam, Noord-Holland, Nederland",
+    "query": "De Pijp, Amsterdam, Netherlands"
+  },
+  "Delft": {
+    "lat": 52.0114017,
+    "lng": 4.35839,
+    "label": "Delft, Zuid-Holland, Nederland",
+    "query": "Delft, Netherlands"
+  },
+  "Den Haag Centraal": {
+    "lat": 52.0808443,
+    "lng": 4.3245487,
+    "label": "Den Haag Centraal, Stationshal, Rivierenbuurt, Centrum, Den Haag, Zuid-Holland, Nederland, 2595 DB, Nederland",
+    "query": "Den Haag Centraal, Netherlands"
+  },
+  "Den Haag HS": {
+    "lat": 52.0701372,
+    "lng": 4.3222758,
+    "label": "Den Haag HS, Stationsplein, Stationsbuurt, Centrum, Den Haag, Zuid-Holland, Nederland, 2515 BW, Nederland",
+    "query": "Den Haag HS, Netherlands"
+  },
+  "Den Haag Mariahoeve": {
+    "lat": 52.0909985,
+    "lng": 4.3700691,
+    "label": "Den Haag Mariahoeve, Appelgaarde, Essesteijn, Voorburg, Leidschendam-Voorburg, Zuid-Holland, Nederland, 2272 TE, Nederland",
+    "query": "Den Haag Mariahoeve, Netherlands"
+  },
+  "Den Helder": {
+    "lat": 52.957976,
+    "lng": 4.760279,
+    "label": "Den Helder, Noord-Holland, Nederland",
+    "query": "Den Helder, Netherlands"
+  },
+  "Dieren": {
+    "lat": 52.0526703,
+    "lng": 6.1014431,
+    "label": "Dieren, Rheden, Gelderland, Nederland",
+    "query": "Dieren, Netherlands"
+  },
+  "Enschede": {
+    "lat": 52.2209855,
+    "lng": 6.8940537,
+    "label": "Enschede, Overijssel, Nederland",
+    "query": "Enschede, Netherlands"
+  },
+  "Frederik Hendrikplnts": {
+    "lat": 52.3794883,
+    "lng": 4.8773271,
+    "label": "Frederik Hendrikplantsoen, Frederik Hendrikbuurt, West, Amsterdam, Noord-Holland, Nederland",
+    "query": "Frederik Hendrikplantsoen, Amsterdam, Netherlands"
+  },
+  "Frederiksplein": {
+    "lat": 52.360354,
+    "lng": 4.8995923,
+    "label": "Frederiksplein, Centrum, Amsterdam, Noord-Holland, Nederland",
+    "query": "Frederiksplein, Amsterdam, Netherlands"
+  },
+  "Haarlem": {
+    "lat": 52.3885317,
+    "lng": 4.6388048,
+    "label": "Haarlem, Noord-Holland, Nederland",
+    "query": "Haarlem, Netherlands"
+  },
+  "Haarlemmerplein": {
+    "lat": 52.3846142,
+    "lng": 4.8837172,
+    "label": "Haarlemmerplein, Haarlemmerbuurt, Centrum, Amsterdam, Noord-Holland, Nederland, 1013 HP, Nederland",
+    "query": "Haarlemmerplein, Netherlands"
+  },
+  "Heemstede-Aerdenhout": {
+    "lat": 52.3595052,
+    "lng": 4.6067862,
+    "label": "Heemstede-Aerdenhout, Zandvoortselaan, Heemstede, Noord-Holland, Nederland, 2106 AN, Nederland",
+    "query": "Heemstede-Aerdenhout, Netherlands"
+  },
+  "Heerlen": {
+    "lat": 50.8876735,
+    "lng": 5.9773285,
+    "label": "Heerlen, Limburg, Nederland",
+    "query": "Heerlen, Netherlands"
+  },
+  "Hofzichtlaan": {
+    "lat": 52.09598,
+    "lng": 4.3617749,
+    "label": "Hofzichtlaan, Mariahoeve, Haagse Hout, Den Haag, Zuid-Holland, Nederland, 2592 JB, Nederland",
+    "query": "Hofzichtlaan, Den Haag, Netherlands"
+  },
+  "Hoofdweg": {
+    "lat": 52.3733866,
+    "lng": 4.8486217,
+    "label": "Hoofdweg, Erasmuspark, West, Amsterdam, Noord-Holland, Nederland, 1056 DG, Nederland",
+    "query": "Hoofdweg, Amsterdam, Netherlands"
+  },
+  "Hoogte Kadijk": {
+    "lat": 52.3679588,
+    "lng": 4.919264,
+    "label": "Hoogte Kadijk, Kadijken, Centrum, Amsterdam, Noord-Holland, Nederland, 1018 BW, Nederland",
+    "query": "Hoogte Kadijk, Amsterdam, Netherlands"
+  },
+  "Jan Pieter Heijestraat": {
+    "lat": 52.3649764,
+    "lng": 4.8626388,
+    "label": "Jan Pieter Heijestraat, Oud-West, West, Amsterdam, Noord-Holland, Nederland, 1053 GK, Nederland",
+    "query": "Jan Pieter Heijestraat, Amsterdam, Netherlands"
+  },
+  "Jan van Galenstraat": {
+    "lat": 52.3726582,
+    "lng": 4.8352937,
+    "label": "Jan van Galenstraat, Nieuw-West, Amsterdam, Noord-Holland, Nederland, 1064 BM, Nederland",
+    "query": "Jan van Galenstraat, Amsterdam, Netherlands"
+  },
+  "Javaplein": {
+    "lat": 52.3638967,
+    "lng": 4.9386308,
+    "label": "Javaplein, Indische Buurt, Oost, Amsterdam, Noord-Holland, Nederland, 1094 HX, Nederland",
+    "query": "Javaplein, Amsterdam, Netherlands"
+  },
+  "Keizersgracht": {
+    "lat": 52.3658854,
+    "lng": 4.8865795,
+    "label": "Keizersgracht, Amsterdam, Noord-Holland, Nederland",
+    "query": "Keizersgracht, Amsterdam, Netherlands"
+  },
+  "Kinkerstraat": {
+    "lat": 52.3656939,
+    "lng": 4.8663692,
+    "label": "Kinkerstraat, West, Amsterdam, Noord-Holland, Nederland",
+    "query": "Kinkerstraat, Amsterdam, Netherlands"
+  },
+  "Kneuterdijk": {
+    "lat": 52.0805811,
+    "lng": 4.3093346,
+    "label": "Kneuterdijk, Museumkwartier, Centrum, Den Haag, Zuid-Holland, Nederland, 2514 EM, Nederland",
+    "query": "Kneuterdijk, Den Haag, Netherlands"
+  },
+  "Koningsplein": {
+    "lat": 52.367051,
+    "lng": 4.8889357,
+    "label": "Koningsplein, Grachtengordel, Centrum, Amsterdam, Noord-Holland, Nederland, 1017 BB, Nederland",
+    "query": "Koningsplein, Amsterdam, Netherlands"
+  },
+  "Kruisplein": {
+    "lat": 51.9219383,
+    "lng": 4.4711603,
+    "label": "Kruisplein, Chinatown, Oude Westen, Centrum, Rotterdam, Zuid-Holland, Nederland",
+    "query": "Kruisplein, Rotterdam, Netherlands"
+  },
+  "Kunstmuseum": {
+    "lat": 52.0902501,
+    "lng": 4.2789667,
+    "label": "Kunstmuseum, Stadhouderslaan, Statenkwartier, Scheveningen, Den Haag, Zuid-Holland, Nederland, 2517 JB, Nederland",
+    "query": "Kunstmuseum, Den Haag, Netherlands"
+  },
+  "Kurhaus": {
+    "lat": 52.1132161,
+    "lng": 4.2816482,
+    "label": "Kurhaus, Palacestraat, Belgisch Park, Scheveningen, Den Haag, Zuid-Holland, Nederland, 2586 HX, Nederland",
+    "query": "Kurhaus, Den Haag, Netherlands"
+  },
+  "Leidseplein": {
+    "lat": 52.3639577,
+    "lng": 4.8827581,
+    "label": "Leidseplein, Korte Leidsedwarsstraat, Centrum, Amsterdam, Noord-Holland, Nederland, 1017 PV, Nederland",
+    "query": "Leidseplein, Amsterdam, Netherlands"
+  },
+  "Leuvehaven": {
+    "lat": 51.9147771,
+    "lng": 4.483452,
+    "label": "Leuvehaven, Stadsdriehoek, Centrum, Rotterdam, Zuid-Holland, Nederland, 3011 VZ, Nederland",
+    "query": "Leuvehaven, Rotterdam, Netherlands"
+  },
+  "Linnaeusstraat": {
+    "lat": 52.36115,
+    "lng": 4.9245476,
+    "label": "Linnaeusstraat, Oost, Amsterdam, Noord-Holland, Nederland, 1093 EG, Nederland",
+    "query": "Linnaeusstraat, Amsterdam, Netherlands"
+  },
+  "Maastricht": {
+    "lat": 50.8512438,
+    "lng": 5.6909768,
+    "label": "Maastricht, Limburg, Nederland",
+    "query": "Maastricht, Netherlands"
+  },
+  "Mook-Molenhoek": {
+    "lat": 51.7665425,
+    "lng": 5.8789752,
+    "label": "Mook-Molenhoek, Lindenlaan, Molenhoek, Mook en Middelaar, Limburg, Nederland, 6584 GB, Nederland",
+    "query": "Mook-Molenhoek, Netherlands"
+  },
+  "Museumpark": {
+    "lat": 51.9113962,
+    "lng": 4.4733996,
+    "label": "Museumpark, Centrum, Rotterdam, Zuid-Holland, Nederland",
+    "query": "Museumpark, Rotterdam, Netherlands"
+  },
+  "Museumplein": {
+    "lat": 52.3572706,
+    "lng": 4.8815398,
+    "label": "Museumplein, Oud-Zuid, Zuid, Amsterdam, Noord-Holland, Nederland, 1071 DJ, Nederland",
+    "query": "Museumplein, Amsterdam, Netherlands"
+  },
+  "muziekgebouw Bimhuis": {
+    "lat": 52.3779694,
+    "lng": 4.9128862,
+    "label": "Bimhuis, 3, Piet Heinkade, Oostelijk Havengebied, Oost, Amsterdam, Noord-Holland, Nederland, 1019 BR, Nederland",
+    "query": "Bimhuis, Amsterdam, Netherlands"
+  },
+  "Nicolaas Beetsstraat": {
+    "lat": 52.3637737,
+    "lng": 4.8667203,
+    "label": "Nicolaas Beetsstraat, Helmersbuurt, Oud-West, West, Amsterdam, Noord-Holland, Nederland, 1053 MZ, Nederland",
+    "query": "Nicolaas Beetsstraat, Amsterdam, Netherlands"
+  },
+  "Nieuwe Haven": {
+    "lat": 51.9109662,
+    "lng": 4.4912189,
+    "label": "Basisschool De Nieuwe Haven, Prins Hendriklaan, Noordereiland, Feijenoord, Rotterdam, Zuid-Holland, Nederland, 3071 LD, Nederland",
+    "query": "Nieuwe Haven, Rotterdam, Netherlands"
+  },
+  "Nieuwezijds Kolk": {
+    "lat": 52.3762599,
+    "lng": 4.8945335,
+    "label": "Nieuwezijds Kolk, Centrum, Amsterdam, Noord-Holland, Nederland",
+    "query": "Nieuwezijds Kolk, Amsterdam, Netherlands"
+  },
+  "Nijmegen": {
+    "lat": 51.8474946,
+    "lng": 5.8637771,
+    "label": "Nijmegen, Gelderland, Nederland",
+    "query": "Nijmegen, Netherlands"
+  },
+  "Noord": {
+    "lat": 52.4052674,
+    "lng": 4.9462925,
+    "label": "Amsterdam-Noord, Ringweg-Noord, Noord, Zunderdorp, Amsterdam, Noord-Holland, Nederland, 1025 ZP, Nederland",
+    "query": "Amsterdam Noord, Amsterdam, Netherlands"
+  },
+  "Noorderpark": {
+    "lat": 52.3945873,
+    "lng": 4.9195035,
+    "label": "Noorderpark, Noord, Amsterdam, Noord-Holland, Nederland",
+    "query": "Noorderpark, Amsterdam, Netherlands"
+  },
+  "Oostenburgergracht": {
+    "lat": 52.368423,
+    "lng": 4.9227484,
+    "label": "Oostenburgergracht, Oostenburg, Oostelijke Eilanden, Centrum, Amsterdam, Noord-Holland, Nederland, 1018 NB, Nederland",
+    "query": "Oostenburgergracht, Amsterdam, Netherlands"
+  },
+  "Overtoom": {
+    "lat": 52.3634262,
+    "lng": 4.8774915,
+    "label": "Overtoom, Oud-West, West, Amsterdam, Noord-Holland, Nederland, 1054 HJ, Nederland",
+    "query": "Overtoom, Amsterdam, Netherlands"
+  },
+  "Overveen": {
+    "lat": 52.3934144,
+    "lng": 4.6115554,
+    "label": "Overveen, Bloemendaal, Noord-Holland, Nederland",
+    "query": "Overveen, Netherlands"
+  },
+  "Paleisstraat": {
+    "lat": 52.3724635,
+    "lng": 4.890108,
+    "label": "Paleisstraat, Burgwallen-Nieuwe Zijde, Centrum, Amsterdam, Noord-Holland, Nederland, 1012 RR, Nederland",
+    "query": "Paleisstraat, Amsterdam, Netherlands"
+  },
+  "Parnassusweg": {
+    "lat": 52.3372748,
+    "lng": 4.8687527,
+    "label": "Parnassusweg, Parnas, Zuidas, Zuid, Amsterdam, Noord-Holland, Nederland, 1081 LC, Nederland",
+    "query": "Parnassusweg, Amsterdam, Netherlands"
+  },
+  "Postjesweg": {
+    "lat": 52.3642921,
+    "lng": 4.8339612,
+    "label": "Postjesweg, Robert Fruinlaan, Slotervaart, Nieuw-West, Amsterdam, Noord-Holland, Nederland, 1065 XR, Nederland",
+    "query": "Postjesweg, Amsterdam, Netherlands"
+  },
+  "Prins Hendrikkade": {
+    "lat": 52.3767852,
+    "lng": 4.9022276,
+    "label": "Prins Hendrikkade, Centrum, Amsterdam, Noord-Holland, Nederland, 1012 AE, Nederland",
+    "query": "Prins Hendrikkade, Amsterdam, Netherlands"
+  },
+  "Prinsengracht": {
+    "lat": 52.375223,
+    "lng": 4.8832819,
+    "label": "Prinsengracht, Jordaan, Centrum, Amsterdam, Noord-Holland, Nederland, 1015 TH, Nederland",
+    "query": "Prinsengracht, Amsterdam, Netherlands"
+  },
+  "Purmerend Overwhere": {
+    "lat": 52.5112223,
+    "lng": 4.9670882,
+    "label": "Purmerend Overwhere, Boeierstraat, Purmerend, Noord-Holland, Nederland, 1443 EN, Nederland",
+    "query": "Purmerend Overwhere, Netherlands"
+  },
+  "Purmerend, Signaal": {
+    "lat": 52.5125726,
+    "lng": 5.0066235,
+    "label": "Chipservice Purmerend, Signaal, De Baanstee, Purmerend, Noord-Holland, Nederland, 1446 XA, Nederland",
+    "query": "Purmerend, Signaal, Netherlands"
+  },
+  "Rembrandtplein": {
+    "lat": 52.365988,
+    "lng": 4.8966112,
+    "label": "Rembrandtplein, Grachtengordel, Centrum, Amsterdam, Noord-Holland, Nederland",
+    "query": "Rembrandtplein, Amsterdam, Netherlands"
+  },
+  "Rhijnvis Feithstraat": {
+    "lat": 52.3601357,
+    "lng": 4.859576,
+    "label": "Rhijnvis Feithstraat, Oud-West, West, Amsterdam, Noord-Holland, Nederland, 1054 TZ, Nederland",
+    "query": "Rhijnvis Feithstraat, Amsterdam, Netherlands"
+  },
+  "Rietlandpark": {
+    "lat": 52.3730902,
+    "lng": 4.9345297,
+    "label": "Rietlandpark, Oost, Amsterdam, Noord-Holland, Nederland",
+    "query": "Rietlandpark, Amsterdam, Netherlands"
+  },
+  "Rijksmuseum": {
+    "lat": 52.3598431,
+    "lng": 4.8850395,
+    "label": "Rijksmuseum, Museumbrug, Museumkwartier, Oud-Zuid, Zuid, Amsterdam, Noord-Holland, Nederland, 1017 RX, Nederland",
+    "query": "Rijksmuseum, Amsterdam, Netherlands"
+  },
+  "Roelof Hartplein": {
+    "lat": 52.3527368,
+    "lng": 4.8821982,
+    "label": "Roelof Hartplein, Museumkwartier, Oud-Zuid, Zuid, Amsterdam, Noord-Holland, Nederland, 1071 TT, Nederland",
+    "query": "Roelof Hartplein, Amsterdam, Netherlands"
+  },
+  "Rokin": {
+    "lat": 52.3682555,
+    "lng": 4.8929518,
+    "label": "Rokin, Centrum, Amsterdam, Noord-Holland, Nederland, 1012 GC, Nederland",
+    "query": "Rokin, Amsterdam, Netherlands"
+  },
+  "Rotterdam Blaak": {
+    "lat": 51.9201338,
+    "lng": 4.4889818,
+    "label": "Rotterdam Blaak, Blaak, Stadsdriehoek, Centrum, Rotterdam, Zuid-Holland, Nederland, 3011 GA, Nederland",
+    "query": "Rotterdam Blaak, Netherlands"
+  },
+  "Rotterdam Centraal": {
+    "lat": 51.9250574,
+    "lng": 4.4692289,
+    "label": "Rotterdam Centraal, Provenierstunnel, CS-Kwartier, Provenierswijk, Centrum, Rotterdam, Zuid-Holland, Nederland, 3013 EA, Nederland",
+    "query": "Rotterdam Centraal, Netherlands"
+  },
+  "Santpoort Noord": {
+    "lat": 52.4338437,
+    "lng": 4.6328181,
+    "label": "Santpoort Noord, Kennemergaardetunneltje, Santpoort-Noord, Velsen, Noord-Holland, Nederland, 2071 LH, Nederland",
+    "query": "Santpoort Noord, Netherlands"
+  },
+  "Schev.slag/beelden aan Zee": {
+    "lat": 52.1105882,
+    "lng": 4.2775515,
+    "label": "Museum Beelden aan Zee, 1, Harteveltstraat, Scheveningen, Den Haag, Zuid-Holland, Nederland, 2586 CJ, Nederland",
+    "query": "Beelden aan Zee, Scheveningen, Den Haag, Netherlands"
+  },
+  "Schiphol": {
+    "lat": 52.3080392,
+    "lng": 4.7621975,
+    "label": "Schiphol, Haarlemmermeer, Noord-Holland, Nederland",
+    "query": "Schiphol, Netherlands"
+  },
+  "Statenplein": {
+    "lat": 52.0910506,
+    "lng": 4.2782543,
+    "label": "Statenplein, Statenkwartier, Scheveningen, Den Haag, Zuid-Holland, Nederland, 2582 EZ, Nederland",
+    "query": "Statenplein, Den Haag, Netherlands"
+  },
+  "Station Blaak": {
+    "lat": 51.9201338,
+    "lng": 4.4889818,
+    "label": "Rotterdam Blaak, Blaak, Stadsdriehoek, Centrum, Rotterdam, Zuid-Holland, Nederland, 3011 GA, Nederland",
+    "query": "Rotterdam Blaak, Rotterdam, Netherlands"
+  },
+  "Station Hollands Spoor": {
+    "lat": 52.0701372,
+    "lng": 4.3222758,
+    "label": "Den Haag HS, Stationsplein, Stationsbuurt, Centrum, Den Haag, Zuid-Holland, Nederland, 2515 BW, Nederland",
+    "query": "Den Haag Hollands Spoor, Den Haag, Netherlands"
+  },
+  "Station Lelylaan": {
+    "lat": 52.3578341,
+    "lng": 4.8339197,
+    "label": "Amsterdam Lelylaan, Cornelis Lelylaan, Overtoomse Veld, Nieuw-West, Amsterdam, Noord-Holland, Nederland, 1062 HX, Nederland",
+    "query": "Amsterdam Lelylaan, Amsterdam, Netherlands"
+  },
+  "Station Mariahoeve": {
+    "lat": 52.0905707,
+    "lng": 4.3692754,
+    "label": "Den Haag Mariahoeve, AEGONplein, Mariahoeve, Haagse Hout, Den Haag, Zuid-Holland, Nederland, 2591 VA, Nederland",
+    "query": "Den Haag Mariahoeve, Den Haag, Netherlands"
+  },
+  "Station Zuid": {
+    "lat": 52.3388074,
+    "lng": 4.873191,
+    "label": "Amsterdam Zuid, 10, Zuidplein, Strawinsky, Zuidas, Zuid, Amsterdam, Noord-Holland, Nederland, 1077 XV, Nederland",
+    "query": "Amsterdam Zuid, Amsterdam, Netherlands"
+  },
+  "Surinameplein": {
+    "lat": 52.3586856,
+    "lng": 4.8528506,
+    "label": "Surinameplein, West, Amsterdam, Noord-Holland, Nederland, 1058 GR, Nederland",
+    "query": "Surinameplein, Amsterdam, Netherlands"
+  },
+  "Uitgeest": {
+    "lat": 52.5303233,
+    "lng": 4.7090367,
+    "label": "Uitgeest, Noord-Holland, Nederland",
+    "query": "Uitgeest, Netherlands"
+  },
+  "Van Baerlestraat": {
+    "lat": 52.3534507,
+    "lng": 4.8819611,
+    "label": "Van Baerlestraat, Museumkwartier, Oud-Zuid, Zuid, Amsterdam, Noord-Holland, Nederland, 1071 AV, Nederland",
+    "query": "Van Baerlestraat, Amsterdam, Netherlands"
+  },
+  "Vasteland": {
+    "lat": 51.91191,
+    "lng": 4.4798156,
+    "label": "Vasteland, Scheepvaartkwartier, Centrum, Rotterdam, Zuid-Holland, Nederland, 3011 BM, Nederland",
+    "query": "Vasteland, Rotterdam, Netherlands"
+  },
+  "Velp": {
+    "lat": 51.9958671,
+    "lng": 5.9751252,
+    "label": "Velp, Rheden, Gelderland, Nederland",
+    "query": "Velp, Netherlands"
+  },
+  "Vijzelgracht": {
+    "lat": 52.3608169,
+    "lng": 4.8911646,
+    "label": "Vijzelgracht, Centrum, Amsterdam, Noord-Holland, Nederland, 1017 HN, Nederland",
+    "query": "Vijzelgracht, Amsterdam, Netherlands"
+  },
+  "Vredespaleis": {
+    "lat": 52.0863964,
+    "lng": 4.2956391,
+    "label": "Vredespaleis, 2, Carnegieplein, Zeeheldenkwartier, Centrum, Den Haag, Zuid-Holland, Nederland, 2517 KJ, Nederland",
+    "query": "Vredespaleis, Den Haag, Netherlands"
+  },
+  "Waterlooplein": {
+    "lat": 52.3684453,
+    "lng": 4.9017859,
+    "label": "Waterlooplein, Nieuwmarkt/Lastage, Centrum, Amsterdam, Noord-Holland, Nederland, 1011 NZ, Nederland",
+    "query": "Waterlooplein, Amsterdam, Netherlands"
+  },
+  "Weena": {
+    "lat": 51.9224135,
+    "lng": 4.4667137,
+    "label": "Weena, Chinatown, Oude Westen, Centrum, Rotterdam, Zuid-Holland, Nederland, 3014 AA, Nederland",
+    "query": "Weena, Rotterdam, Netherlands"
+  },
+  "Weesperplein": {
+    "lat": 52.3617273,
+    "lng": 4.9076793,
+    "label": "Weesperplein, Weesperbuurt, Centrum, Amsterdam, Noord-Holland, Nederland",
+    "query": "Weesperplein, Amsterdam, Netherlands"
+  },
+  "Westermarkt": {
+    "lat": 52.3744749,
+    "lng": 4.8845544,
+    "label": "Westermarkt, Grachtengordel, Centrum, Amsterdam, Noord-Holland, Nederland, 1016 DK, Nederland",
+    "query": "Westermarkt, Amsterdam, Netherlands"
+  },
+  "Wibautstraat": {
+    "lat": 52.3544624,
+    "lng": 4.9120253,
+    "label": "Wibautstraat, Weesperzijde, Parooldriehoek, Oost, Amsterdam, Noord-Holland, Nederland, 1091 GR, Nederland",
+    "query": "Wibautstraat, Amsterdam, Netherlands"
+  },
+  "Witte de Withstraat": {
+    "lat": 51.9155244,
+    "lng": 4.4767837,
+    "label": "Witte de Withstraat, Cool, Centrum, Rotterdam, Zuid-Holland, Nederland, 3012 XD, Nederland",
+    "query": "Witte de Withstraat, Rotterdam, Netherlands"
+  },
+  "Woudestein": {
+    "lat": 51.9166078,
+    "lng": 4.5189226,
+    "label": "Woudestein, Kralingen-Oost, Rotterdam, Zuid-Holland, Nederland, 3063 DA, Nederland",
+    "query": "Woudestein, Rotterdam, Netherlands"
+  },
+  "Zaandam": {
+    "lat": 52.4424926,
+    "lng": 4.8298607,
+    "label": "Zaandam, Zaanstad, Noord-Holland, Nederland",
+    "query": "Zaandam, Netherlands"
+  },
+  "Zaandijk Zaanse Schans": {
+    "lat": 52.4692791,
+    "lng": 4.8051566,
+    "label": "Zaandijk Zaanse Schans, Kogertunnel, Koog aan de Zaan, Zaanstad, Noord-Holland, Nederland, 1541 LK, Nederland",
+    "query": "Zaandijk Zaanse Schans, Netherlands"
+  },
+  "Zandvoort aan Zee": {
+    "lat": 52.3757259,
+    "lng": 4.5314622,
+    "label": "Zandvoort aan Zee, Oosterveld, Parkbuurt, Zandvoort, Noord-Holland, Nederland, 2041 GB, Nederland",
+    "query": "Zandvoort aan Zee, Netherlands"
+  },
+  "Zeeburgerdijk": {
+    "lat": 52.3656596,
+    "lng": 4.9480711,
+    "label": "Zeeburgerdijk, Oost, Amsterdam, Noord-Holland, Nederland, 1095 LG, Nederland",
+    "query": "Zeeburgerdijk, Amsterdam, Netherlands"
+  },
+  "Zoutkeetsgracht": {
+    "lat": 52.3883486,
+    "lng": 4.8906859,
+    "label": "Zoutkeetsgracht, Centrum, Amsterdam, Noord-Holland, Nederland, 1013 NK, Nederland",
+    "query": "Zoutkeetsgracht, Amsterdam, Netherlands"
+  },
+  "Aachen Hbf": {
+    "lat": 50.7677663,
+    "lng": 6.0913818,
+    "label": "Aachen Hauptbahnhof, 2a, Bahnhofstraße, Kaiserplatz, Burtscheid, Aachen-Mitte, Aachen, Städteregion Aachen, Nordrhein-Westfalen, 52064, Deutschland",
+    "query": "Aachen Hauptbahnhof, Aachen, Germany"
+  },
+  "Amsterdam, Mosplein": {
+    "lat": 52.3911317,
+    "lng": 4.9112266,
+    "label": "Mosplein, Volewijck, Noord, Amsterdam, Noord-Holland, Nederland, 1031 EJ, Nederland",
+    "query": "Mosplein, Amsterdam, Netherlands"
+  },
+  "Amsterdam, Stenendokweg": {
+    "lat": 52.4072647,
+    "lng": 4.8928537,
+    "label": "Stenendokweg, Noord, Amsterdam, Noord-Holland, Nederland, 1033 PL, Nederland",
+    "query": "Stenendokweg, Amsterdam, Netherlands"
+  },
+  "Apeldoorn, De Veenkamp": {
+    "lat": 52.2292989,
+    "lng": 5.9582869,
+    "label": "De Veenkamp, Koninginnelaan, Kerschoten-West, Noord, Apeldoorn, Gelderland, Nederland, 7315 BV, Nederland",
+    "query": "De Veenkamp, Apeldoorn, Netherlands"
+  },
+  "Apeldoorn, Gedenknaald": {
+    "lat": 52.2267395,
+    "lng": 5.9475856,
+    "label": "Gedenknaald, Loolaan, Sprengenweg-Noord, Centrum, Apeldoorn, Gelderland, Nederland, 7315 AH, Nederland",
+    "query": "Gedenknaald, Apeldoorn, Netherlands"
+  },
+  "Apeldoorn, Station": {
+    "lat": 52.2092784,
+    "lng": 5.9689735,
+    "label": "Apeldoorn, 12, Stationsplein, De Haven, Centrum, Apeldoorn, Gelderland, Nederland, 7311 NZ, Nederland",
+    "query": "Station Apeldoorn, Apeldoorn, Netherlands"
+  },
+  "Den Helder, Station": {
+    "lat": 52.9565338,
+    "lng": 4.7598701,
+    "label": "Station Den Helder, Boerhaavestraat, Centrum, Den Helder, Noord-Holland, Nederland, 1782 AA, Nederland",
+    "query": "Station Den Helder, Den Helder, Netherlands"
+  },
+  "Heemstede, Stat.Heemstede-Aerd": {
+    "lat": 52.3594602,
+    "lng": 4.6067844,
+    "label": "Station Heemstede-Aerdenhout, Leidsevaartweg, Heemstede, Noord-Holland, Nederland, 2106 ET, Nederland",
+    "query": "Station Heemstede-Aerdenhout, Heemstede, Netherlands"
+  },
+  "J.P. Heijestraat": {
+    "lat": 52.3606617,
+    "lng": 4.8653292,
+    "label": "Jan Pieter Heijestraat, Oud-West, West, Amsterdam, Noord-Holland, Nederland, 1054 MN, Nederland",
+    "query": "Jan Pieter Heijestraat, Amsterdam, Netherlands"
+  },
+  "Purmerend, Anne Franklaan": {
+    "lat": 52.5085263,
+    "lng": 4.9714881,
+    "label": "Anne Franklaan, Purmerend, Noord-Holland, Nederland, 1443 JA, Nederland",
+    "query": "Anne Franklaan, Purmerend, Netherlands"
+  },
+  "Purmerend, Churchilllaan": {
+    "lat": 52.5090156,
+    "lng": 4.9678182,
+    "label": "Churchilllaan, Purmerend, Noord-Holland, Nederland, 1443 BA, Nederland",
+    "query": "Churchilllaan, Purmerend, Netherlands"
+  },
+  "Purmerend, Kelvinstraat": {
+    "lat": 52.5159476,
+    "lng": 4.9965352,
+    "label": "Kelvinstraat, De Baanstee, Purmerend, Noord-Holland, Nederland, 1446 TK, Nederland",
+    "query": "Kelvinstraat, Purmerend, Netherlands"
+  },
+  "Purmerend, Station Overwhere": {
+    "lat": 52.5105549,
+    "lng": 4.9669083,
+    "label": "Station Overwhere, Churchilllaan, Purmerend, Noord-Holland, Nederland, 1443 EN, Nederland",
+    "query": "Station Overwhere, Purmerend, Netherlands"
+  },
+  "Purmerend, Tramplein": {
+    "lat": 52.5081238,
+    "lng": 4.9435813,
+    "label": "Tramplein, Purmerend, Noord-Holland, Nederland, 1441 GP, Nederland",
+    "query": "Tramplein, Purmerend, Netherlands"
+  },
+  "Purmerend, Veenweidestraat": {
+    "lat": 52.4985127,
+    "lng": 4.9626591,
+    "label": "Veenweidestraat, Purmerend, Noord-Holland, Nederland, 1441 NC, Nederland",
+    "query": "Veenweidestraat, Purmerend, Netherlands"
+  },
+  "Vogelenzang, Waterleiding": {
+    "lat": 52.3455575,
+    "lng": 4.5854793,
+    "label": "Waterleiding, Vogelenzangseweg, Vogelenzang, Bloemendaal, Noord-Holland, Nederland, 2111 HS, Nederland",
+    "query": "Waterleiding, Vogelenzang, Netherlands"
+  },
+  "Zandvoort, Waterleiding/nw. Un": {
+    "lat": 52.3649965,
+    "lng": 4.5530316,
+    "label": "Waterleiding/Nieuw Unicum, Zandvoortselaan, Zandvoort, Noord-Holland, Nederland, 2042 XK, Nederland",
+    "query": "Waterleiding, Zandvoort, Netherlands"
+  },
+  "Zandvoort, Zandvoort Centrum": {
+    "lat": 52.3800658,
+    "lng": 4.5480842,
+    "label": "Huisartsen Centrum Zandvoort, 1, Thomsonstraat, Zandvoort, Noord-Holland, Nederland, 2041 TA, Nederland",
+    "query": "Zandvoort Centrum, Zandvoort, Netherlands"
+  },
+  "C. van Eesterenlaan": {
+    "lat": 52.3735329,
+    "lng": 4.9383497,
+    "label": "C. van Eesterenlaan, Oostelijk Havengebied, Oost, Amsterdam, Noord-Holland, Nederland, 1019 JN, Nederland",
+    "query": "C. van Eesterenlaan, Amsterdam, Netherlands"
+  },
+  "Den Helder, Steiger Teso": {
+    "lat": 52.9619561,
+    "lng": 4.7780928,
+    "label": "Steiger TESO, Havenplein, Havenbuurt, Den Helder, Noord-Holland, Nederland, 1781 AB, Nederland",
+    "query": "Steiger TESO, Den Helder, Netherlands"
+  },
+  "Kievitslaan": {
+    "lat": 51.9083505,
+    "lng": 4.4724311,
+    "label": "Kievitslaan, Scheepvaartkwartier, Centrum, Rotterdam, Zuid-Holland, Nederland, 3016 CG, Nederland",
+    "query": "Kievitslaan, Rotterdam, Netherlands"
+  },
+  "Van der Woertstraat": {
+    "lat": 52.099721,
+    "lng": 4.3141749,
+    "label": "Van der Woertstraat, Waalsdorp, Haagse Hout, Den Haag, Zuid-Holland, Nederland, 2597 PJ, Nederland",
+    "query": "Van der Woertstraat, Den Haag, Netherlands"
+  }
+}

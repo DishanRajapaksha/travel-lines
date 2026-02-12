@@ -25,3 +25,16 @@ dist-ssr
 
 # User request
 public/
+
+# Local environment files
+.env
+.env.*
+!.env.example
+backend/.env
+!backend/.env.example
+frontend/.env
+!frontend/.env.example
+
+# Backend runtime artifacts
+backend/data/
+backend/server

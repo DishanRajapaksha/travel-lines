@@ -1,10 +1,13 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { setTimeout as delay } from 'node:timers/promises';
 
-const CSV_PATH = path.resolve('2024-09-21_2025-12-30.csv');
-const OUT_PATH = path.resolve('public/data/stopCoords.json');
-const USER_AGENT = 'trains-visualizer/1.0 (local script)';
+const SCRIPT_DIR = path.dirname(fileURLToPath(import.meta.url));
+const FRONTEND_DIR = path.resolve(SCRIPT_DIR, '..');
+const CSV_PATH = path.resolve(process.env.CSV_PATH || path.join(FRONTEND_DIR, 'trips.csv'));
+const OUT_PATH = path.join(FRONTEND_DIR, 'src/data/bundledStopCoords.json');
+const USER_AGENT = 'travel-lines/1.0 (local script)';
 
 const overrides = {
   '1e C. Huygensstraat': '1e Constantijn Huygensstraat, Amsterdam, Netherlands',
@@ -215,7 +218,16 @@ async function main() {
 
   try {
     const raw = await fs.readFile(OUT_PATH, 'utf8');
-    existing = JSON.parse(raw);
+    const parsed = JSON.parse(raw);
+    if (parsed && typeof parsed === 'object' && parsed.stops) {
+      existing = parsed;
+    } else {
+      existing = {
+        generatedAt: null,
+        stops: parsed || {},
+        unmatched: []
+      };
+    }
   } catch {
     // No existing file.
   }
@@ -246,11 +258,11 @@ async function main() {
       output.unmatched.push(name);
     }
 
-    await fs.writeFile(OUT_PATH, JSON.stringify(output, null, 2));
+    await fs.writeFile(OUT_PATH, JSON.stringify(output.stops, null, 2));
     await delay(1100);
   }
 
-  await fs.writeFile(OUT_PATH, JSON.stringify(output, null, 2));
+  await fs.writeFile(OUT_PATH, JSON.stringify(output.stops, null, 2));
   console.log(`Geocoded ${Object.keys(output.stops).length} stops.`);
   if (output.unmatched.length) {
     console.log('Unmatched stops:', output.unmatched.join(', '));
